@@ -16,8 +16,8 @@ RUN WITH XAMPP
 1. Copy this folder to C:\xampp\htdocs\Eng_Muscab_Portfolio
 2. Start Apache and MySQL in XAMPP.
 3. Open http://localhost/phpmyadmin
-4. Import database.sql (creates eng_muscab_portfolio and messages table).
-5. Open http://localhost/Eng_Muscab_Portfolio/index.php
+4. Import database.sql (creates Eng_muscab and messages table).
+5. Open http://localhost/Eng_Muscab/index.php
 6. Contact form messages are saved in the MySQL messages table.
 
 DATABASE
